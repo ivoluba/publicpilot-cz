@@ -1,14 +1,19 @@
 <!doctype html>
-<html lang="sk">
+<html lang="cs">
 <head>
 <meta charset="utf-8">
-<title>Public Pilot</title>
+<title>Public Pilot – česky</title>
 <meta name="robots" content="noindex">
-<link rel="canonical" href="https://publicpilot.sk/">
-<meta http-equiv="refresh" content="0; url=https://publicpilot.sk/">
-<script>location.replace("https://publicpilot.sk" + location.pathname + location.search + location.hash);</script>
+<link rel="canonical" href="https://publicpilot.sk/cz/">
+<meta http-equiv="refresh" content="0; url=https://publicpilot.sk/cz/">
+<script>
+  // Úvodná stránka vedie na jazykovú verziu, iné cesty sa zachovajú.
+  var p = location.pathname;
+  var target = (p === "/" || p === "/index.html") ? "/cz/" : p;
+  location.replace("https://publicpilot.sk" + target + location.search + location.hash);
+</script>
 </head>
 <body>
-<p>Web Public Pilot nájdete na <a href="https://publicpilot.sk/">publicpilot.sk</a>.</p>
+<p><a href="https://publicpilot.sk/cz/">publicpilot.sk/cz/</a></p>
 </body>
 </html>
